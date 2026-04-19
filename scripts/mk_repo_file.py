@@ -248,7 +248,7 @@ def main() -> None:
     parser.add_argument('--include-prefix', action="append", default=[],
                         help="only include paths if they start with the specified prefix")
     parser.add_argument('--exclude-path', action="append", default=[], help="paths to exclude from fetching")
-    parser.add_argument('--jobs', '-j', default=multiprocessing.cpu_count(), type=int, help="number of concurrent jobs")
+    parser.add_argument('--jobs', '-j', default=4, type=int, help="number of concurrent jobs")
     parser.add_argument('url', help="manifest URL")
     parser.add_argument('ref', help="manifest ref")
     args = parser.parse_args()
