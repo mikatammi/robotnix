@@ -152,15 +152,19 @@ in
         # https://github.com/LineageOS/android_packages_apps_Updater#server-requirements
         builtins.toJSON {
           response = [
-            {
+            ({
               "datetime" = config.buildDateTime;
               "filename" = ota.name;
               "id" = config.buildNumber;
               "romtype" = config.envVars.RELEASE_TYPE;
               "size" = "ROM_SIZE";
-              "url" = "${config.apps.updater.url}${ota.name}";
               "version" = config.flavorVersion;
-            }
+            } // lib.optionalAttrs config.apps.updater.enable {
+              # Only emit `url` when the updater is configured — otherwise
+              # `otaDir` eval would force-interpolate a potentially-null
+              # `config.apps.updater.url` and fail.
+              "url" = "${config.apps.updater.url}${ota.name}";
+            })
           ];
         }
       );
