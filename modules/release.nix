@@ -79,7 +79,13 @@ let
 
       export PATH=${lib.getBin pkgs.zip}/bin:${lib.getBin pkgs.unzip}/bin:$PATH
       ${pkgs.runtimeShell} ${config.source.dirs."device/common".src}/generate-factory-images-common.sh
-      mv *-factory-*.zip ${out}
+      # device/common's generate-factory-images-common.sh emits
+      #   $PRODUCT-$VERSION-factory-<8-char-sha256>.zip
+      # so match that exact name pattern. The original `*-factory-*.zip`
+      # glob was too loose (choked on leftover zips from prior runs);
+      # upstream's 1ebe09a fix to `$PRODUCT-factory-$VERSION.zip` does
+      # not match the AOSP script's actual output on our pinning.
+      mv $PRODUCT-$VERSION-factory-*.zip ${out}
   '';
 in
 {
