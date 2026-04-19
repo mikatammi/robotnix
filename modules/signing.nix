@@ -449,6 +449,15 @@ in
 
               substituteInPlace $out/bin/make_key --replace openssl ${lib.getBin pkgs.openssl}/bin/openssl
 
+              # make_key upstream hardcodes `openssl genrsa -f4 2048`. Patch
+              # it to track config.signing.apkKeySize instead so users can
+              # opt into 4096-bit app signing keys. LineageOS flavor pins
+              # apkKeySize = 2048 via mkForce by default; override with
+              # `signing.apkKeySize = lib.mkOverride 25 4096;` (or similar)
+              # per-device config to get 4096-bit generation.
+              substituteInPlace $out/bin/make_key \
+                --replace 'genrsa -f4 2048' 'genrsa -f4 ${toString config.signing.apkKeySize}'
+
               cp ${config.source.dirs."external/avb".src}/${avbtoolFilename} $out/bin/avbtool
 
               patchShebangs $out/bin
