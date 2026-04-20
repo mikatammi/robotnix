@@ -102,6 +102,29 @@ in
         '';
       };
 
+      keysWithLineage = mkOption {
+        default = [ ];
+        type = types.listOf types.str;
+        description = ''
+          List of signing keys (identifiers relative to `$KEYSDIR`, e.g.
+          `"''${config.device}/releasekey"`) for which an apksigner
+          proof-of-rotation file is available at
+          `$KEYSDIR/<key>.lineage.bin`. When set, sign_target_files_apks
+          forwards `--lineage` to apksigner for every APK signed with a
+          listed key, so devices that already have the APK installed under
+          the old cert accept the new-cert-signed replacement as an
+          upgrade and preserve per-app UID + data.
+
+          Generate a lineage file with:
+            apksigner rotate --out <key>.lineage.bin \
+              --old-signer --key old.pk8 --cert old.x509.pem \
+              --new-signer --key new.pk8 --cert new.x509.pem
+
+          Requires the robotnix patch
+          0006-sign_target_files_apks-add-key_lineage-CLI-flag.patch.
+        '';
+      };
+
       extraApexPayloadKeys = mkOption {
         default = { };
         type = types.attrsOf types.str;
@@ -228,6 +251,14 @@ in
           ./0003-releasetools-add-pkcs11_mode-cli-flag.patch
           ./0004-add-public_key_map-option.patch
           ./0005-signapk-add-keyStorePinFile-option.patch
+        ])
+        # Gate on a non-empty keysWithLineage so the build-tools source hash
+        # (and thus all of AOSP) is not invalidated for users who don't use
+        # proof-of-rotation. The patch itself is behaviour-compatible when
+        # --key_lineage is not passed, but we only want to emit the flag
+        # (and thus require the patch) when the user has opted in.
+        (lib.mkIf (config.androidVersion >= 16 && cfg.keysWithLineage != [ ]) [
+          ./0006-sign_target_files_apks-add-key_lineage-CLI-flag.patch
         ])
       ];
       "tools/apksig".patches = lib.mkIf (config.androidVersion >= 16) [
@@ -410,7 +441,10 @@ in
         (lib.mapAttrsToList (from: to: "--key_mapping ${from}=\"${signapkKeyNameMap to}\"") cfg.keyMappings)
         ++ (lib.mapAttrsToList (
           apk: key: "--extra_apks ${apk}=\"${signapkKeyNameMap key}\""
-        ) cfg.extraApks);
+        ) cfg.extraApks)
+        ++ (map (
+          key: "--key_lineage \"${signapkKeyNameMap key}\"=\"$KEYSDIR/${key}.lineage.bin\""
+        ) cfg.keysWithLineage);
       apexFlags = lib.mapAttrsToList (
         apex: key: "--extra_apex_payload_key ${apex}=\"${avbtoolKeyMap key}\""
       ) cfg.extraApexPayloadKeys;
