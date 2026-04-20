@@ -35,7 +35,7 @@ diff --git a/tools/releasetools/sign_target_files_apks.py b/tools/releasetools/s
  OPTIONS.rebuild_recovery = False
  OPTIONS.replace_ota_keys = False
  OPTIONS.remove_avb_public_keys = None
-@@ -599,9 +600,30 @@ def SignApk(data, keyname, pw, platform_api_level, codename_to_api_level_map,
+@@ -599,9 +600,39 @@ def SignApk(data, keyname, pw, platform_api_level, codename_to_api_level_map,
      # Force APK signer to use SHA-1
      min_api_level = 1
 
@@ -55,9 +55,18 @@ diff --git a/tools/releasetools/sign_target_files_apks.py b/tools/releasetools/s
 +    # accepted with /data preserved. Our min-sdk is 36 (Android 16),
 +    # well past the v3-required era (API 28+), so v3-only signatures
 +    # install everywhere the OS actually boots.
++    #
++    # --rotation-min-sdk-version=28: apksigner defaults this to 33, which
++    # would leave SDK 28..32 uncovered by any signer we provide (the old
++    # signer would be expected to cover the pre-rotation window, but we
++    # only pass the new one) — apksigner then errors with "signer configs
++    # do not cover the SDK range for V3 support". 28 is the oldest API
++    # where v3 exists, so declaring rotation from 28 makes the new signer
++    # cover the entire v3 range and v3 signing proceeds.
 +    extra_apksigner_args = (OPTIONS.extra_apksigner_args +
 +                            ['--v1-signing-enabled=false',
 +                             '--v2-signing-enabled=false',
++                             '--rotation-min-sdk-version=28',
 +                             '--lineage', OPTIONS.key_lineage[keyname]])
    common.SignFile(unsigned.name, signed.name, keyname, pw,
                    min_api_level=min_api_level,
