@@ -35,14 +35,22 @@ diff --git a/tools/releasetools/sign_target_files_apks.py b/tools/releasetools/s
  OPTIONS.rebuild_recovery = False
  OPTIONS.replace_ota_keys = False
  OPTIONS.remove_avb_public_keys = None
-@@ -599,9 +600,14 @@ def SignApk(data, keyname, pw, platform_api_level, codename_to_api_level_map,
+@@ -599,9 +600,22 @@ def SignApk(data, keyname, pw, platform_api_level, codename_to_api_level_map,
      # Force APK signer to use SHA-1
      min_api_level = 1
 
 +  extra_apksigner_args = None
 +  if keyname in OPTIONS.key_lineage:
++    # v1 JAR signatures don't carry a SigningCertificateLineage, so
++    # apksigner refuses --lineage unless either (a) v1 signing is off or
++    # (b) the oldest signer is also passed so v1 is signed with the old
++    # key and v3 with the new. Option (b) doesn't fit our one-key-per-apk
++    # flow, so we disable v1 explicitly — rotation semantics require v3
++    # anyway, and our 23.2 target is min-sdk 36 (Android 16), well above
++    # the API 24 threshold where v2 alone is sufficient for install.
 +    extra_apksigner_args = (OPTIONS.extra_apksigner_args +
-+                            ['--lineage', OPTIONS.key_lineage[keyname]])
++                            ['--v1-signing-enabled=false',
++                             '--lineage', OPTIONS.key_lineage[keyname]])
    common.SignFile(unsigned.name, signed.name, keyname, pw,
                    min_api_level=min_api_level,
 -                  codename_to_api_level_map=codename_to_api_level_map)
