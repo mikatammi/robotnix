@@ -439,9 +439,7 @@ in
 
       apkFlags =
         (lib.mapAttrsToList (from: to: "--key_mapping ${from}=\"${signapkKeyNameMap to}\"") cfg.keyMappings)
-        ++ (lib.mapAttrsToList (
-          apk: key: "--extra_apks ${apk}=\"${signapkKeyNameMap key}\""
-        ) cfg.extraApks)
+        ++ (lib.mapAttrsToList (apk: key: "--extra_apks ${apk}=\"${signapkKeyNameMap key}\"") cfg.extraApks)
         ++ (map (
           key: "--key_lineage \"${signapkKeyNameMap key}\"=\"$KEYSDIR/${key}.lineage.bin\""
         ) cfg.keysWithLineage);
