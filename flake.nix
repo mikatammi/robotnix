@@ -70,6 +70,7 @@
             rustc
             pkg-config
             openssl
+            jq
             (callPackage ./pkgs/fetchgit/nix-prefetch-git.nix { })
           ];
         };
