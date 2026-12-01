@@ -327,7 +327,15 @@ pub async fn prefetch_lineage_dependencies(
                 if !fetch_queue.contains(&new_project.path) {
                     fetch_queue.push(new_project.path.clone());
                 }
-                if !lockfile.entries.contains_key(&new_project.path) {
+                // Only skip dependencies that are already active in this run (e.g. a
+                // kernel snippet project shared by several devices). Entries carried
+                // over from the previous lockfile were marked inactive by
+                // `deactivate_all`, and `add_project` is what re-activates them.
+                let already_active = lockfile
+                    .entries
+                    .get(&new_project.path)
+                    .is_some_and(|entry| entry.project.active);
+                if !already_active {
                     lockfile.add_project(new_project)?;
                 }
             }
