@@ -149,7 +149,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "FP5": {
@@ -206,7 +206,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "FP6": {
@@ -255,6 +255,21 @@
       }
     },
     "default_branch": "lineage-22.2",
+    "period": "W"
+  },
+  "P26": {
+    "name": "P26",
+    "vendor": "xelex",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_xelex_P26",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "PL2": {
@@ -383,7 +398,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "RP6": {
@@ -404,7 +419,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "RPN": {
@@ -425,7 +440,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "Spacewar": {
@@ -476,7 +491,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "TP1803": {
@@ -557,7 +572,70 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
+    "period": "W"
+  },
+  "X00TD": {
+    "name": "X00TD",
+    "vendor": "asus",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-15.1": {
+        "repo_url": "https://github.com/LineageOS/android_device_asus_X00TD",
+        "revision": "refs/heads/lineage-15.1",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      },
+      "lineage-16.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_asus_X00TD",
+        "revision": "refs/heads/lineage-16.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      },
+      "lineage-17.1": {
+        "repo_url": "https://github.com/LineageOS/android_device_asus_X00TD",
+        "revision": "refs/heads/lineage-17.1",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      },
+      "lineage-18.1": {
+        "repo_url": "https://github.com/LineageOS/android_device_asus_X00TD",
+        "revision": "refs/heads/lineage-18.1",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      },
+      "lineage-19.1": {
+        "repo_url": "https://github.com/LineageOS/android_device_asus_X00TD",
+        "revision": "refs/heads/lineage-19.1",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      },
+      "lineage-20": {
+        "repo_url": "https://github.com/LineageOS/android_device_asus_X00TD",
+        "revision": "refs/heads/lineage-20",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      },
+      "lineage-21": {
+        "repo_url": "https://github.com/LineageOS/android_device_asus_X00TD",
+        "revision": "refs/heads/lineage-21",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      },
+      "lineage-22.1": {
+        "repo_url": "https://github.com/LineageOS/android_device_asus_X00TD",
+        "revision": "refs/heads/lineage-22.1",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      },
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_asus_X00TD",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "Z01R": {
@@ -689,7 +767,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "a52q": {
@@ -746,7 +824,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "a52sxq": {
@@ -797,7 +875,37 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
+    "period": "W"
+  },
+  "a53x": {
+    "name": "a53x",
+    "vendor": "samsung",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_samsung_a53x",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
+    "period": "W"
+  },
+  "a55x": {
+    "name": "a55x",
+    "vendor": "samsung",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_samsung_a55x",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "a71": {
@@ -911,7 +1019,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "a73xq": {
@@ -962,7 +1070,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "akari": {
@@ -1172,7 +1280,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "alioth": {
@@ -1241,7 +1349,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "apollon": {
@@ -1304,7 +1412,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "aston": {
@@ -1343,7 +1451,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "astonc": {
@@ -1370,7 +1478,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "audi": {
@@ -1601,7 +1709,46 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
+    "period": "W"
+  },
+  "avicii": {
+    "name": "avicii",
+    "vendor": "oneplus",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-17.1": {
+        "repo_url": "https://github.com/LineageOS/android_device_oneplus_avicii",
+        "revision": "refs/heads/lineage-17.1",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      },
+      "lineage-20": {
+        "repo_url": "https://github.com/LineageOS/android_device_oneplus_avicii",
+        "revision": "refs/heads/lineage-20",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      },
+      "lineage-21": {
+        "repo_url": "https://github.com/LineageOS/android_device_oneplus_avicii",
+        "revision": "refs/heads/lineage-21",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      },
+      "lineage-22.1": {
+        "repo_url": "https://github.com/LineageOS/android_device_oneplus_avicii",
+        "revision": "refs/heads/lineage-22.1",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      },
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_oneplus_avicii",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "axolotl": {
@@ -1679,7 +1826,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "bale": {
@@ -1700,7 +1847,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "bangkk": {
@@ -1745,7 +1892,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "baracus": {
@@ -1856,7 +2003,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "bathena": {
@@ -1895,7 +2042,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "beast": {
@@ -2048,7 +2195,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "berlin": {
@@ -2117,7 +2264,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "berlna": {
@@ -2186,7 +2333,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "beryllium": {
@@ -2606,7 +2753,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "blazer": {
@@ -2627,7 +2774,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "bluejay": {
@@ -2696,7 +2843,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "blueline": {
@@ -2921,7 +3068,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "bramble": {
@@ -3002,7 +3149,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "bronco": {
@@ -3041,7 +3188,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "c1s": {
@@ -3062,7 +3209,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "c2s": {
@@ -3083,7 +3230,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "caihong": {
@@ -3122,7 +3269,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "caiman": {
@@ -3173,7 +3320,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "capri": {
@@ -3212,7 +3359,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "caprip": {
@@ -3275,7 +3422,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "cas": {
@@ -3296,7 +3443,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "casuarina": {
@@ -3404,7 +3551,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "channel": {
@@ -3623,7 +3770,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "cheryl": {
@@ -3830,7 +3977,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "comet": {
@@ -3881,7 +4028,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "coral": {
@@ -3974,7 +4121,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "corvette": {
@@ -4127,7 +4274,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "d1": {
@@ -4568,7 +4715,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "devon": {
@@ -4631,7 +4778,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "dipper": {
@@ -4835,7 +4982,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "diting": {
@@ -4874,7 +5021,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "dm1q": {
@@ -4895,7 +5042,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "dm3q": {
@@ -4916,7 +5063,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "dodge": {
@@ -4955,7 +5102,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "dopinder": {
@@ -5087,7 +5234,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "dubai": {
@@ -5156,7 +5303,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "dumpling": {
@@ -5288,7 +5435,37 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
+    "period": "W"
+  },
+  "ebba": {
+    "name": "ebba",
+    "vendor": "oneplus",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_oneplus_ebba",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
+    "period": "W"
+  },
+  "ellis": {
+    "name": "ellis",
+    "vendor": "motorola",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_motorola_ellis",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "enchilada": {
@@ -5444,7 +5621,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "equuleus": {
@@ -5570,7 +5747,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "evert": {
@@ -5685,6 +5862,21 @@
       }
     },
     "default_branch": "lineage-23.2",
+    "period": "W"
+  },
+  "fairlady": {
+    "name": "fairlady",
+    "vendor": "oneplus",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_oneplus_fairlady",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "fajita": {
@@ -5846,7 +6038,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "flame": {
@@ -5939,7 +6131,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "fogo": {
@@ -5978,7 +6170,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "fogos": {
@@ -6023,7 +6215,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "foster": {
@@ -6224,7 +6416,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "fuxi": {
@@ -6257,7 +6449,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "g0s": {
@@ -6278,7 +6470,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "g710n": {
@@ -6335,6 +6527,21 @@
     "default_branch": "lineage-22.2",
     "period": "W"
   },
+  "gale": {
+    "name": "gale",
+    "vendor": "xiaomi",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_xiaomi_gale",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
+    "period": "W"
+  },
   "garnet": {
     "name": "garnet",
     "vendor": "xiaomi",
@@ -6359,7 +6566,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "gauguin": {
@@ -6434,7 +6641,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "gemini": {
@@ -6542,7 +6749,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "ginkgo": {
@@ -6605,7 +6812,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "giulia": {
@@ -6767,7 +6974,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "gta4lwifi": {
@@ -6830,7 +7037,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "gta4xl": {
@@ -7229,7 +7436,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "gts7lwifi": {
@@ -7280,7 +7487,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "gts7xl": {
@@ -7331,7 +7538,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "gts7xlwifi": {
@@ -7382,7 +7589,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "guacamole": {
@@ -7481,7 +7688,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "guacamoleb": {
@@ -7568,7 +7775,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "guam": {
@@ -7625,7 +7832,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "guamna": {
@@ -7646,7 +7853,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "guamp": {
@@ -7709,7 +7916,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "gunnar": {
@@ -7754,7 +7961,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "h830": {
@@ -8450,7 +8657,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "haydn": {
@@ -8576,7 +8783,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "hotdog": {
@@ -8669,7 +8876,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "hotdogb": {
@@ -8750,7 +8957,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "hummer": {
@@ -8771,7 +8978,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "husky": {
@@ -8828,7 +9035,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "ibiza": {
@@ -8849,7 +9056,37 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
+    "period": "W"
+  },
+  "iceland": {
+    "name": "iceland",
+    "vendor": "oneplus",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_oneplus_iceland",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
+    "period": "W"
+  },
+  "infiniti": {
+    "name": "infiniti",
+    "vendor": "oneplus",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_oneplus_infiniti",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "ingot": {
@@ -8906,7 +9143,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "instantnoodle": {
@@ -8987,7 +9224,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "instantnoodlep": {
@@ -9068,7 +9305,22 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
+    "period": "W"
+  },
+  "jagar": {
+    "name": "jagar",
+    "vendor": "daylight",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_daylight_jagar",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "jaws": {
@@ -9089,7 +9341,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "joan": {
@@ -9278,7 +9530,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "kebab": {
@@ -9359,7 +9611,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "kiev": {
@@ -9521,7 +9773,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "komodo": {
@@ -9572,7 +9824,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "ktm": {
@@ -9593,7 +9845,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "l01k": {
@@ -9704,7 +9956,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "lancelot": {
@@ -9743,7 +9995,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "larry": {
@@ -9788,7 +10040,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "laurel_sprout": {
@@ -9827,7 +10079,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "lemonade": {
@@ -9908,7 +10160,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "lemonadep": {
@@ -9989,7 +10241,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "lemonades": {
@@ -10052,7 +10304,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "lexus": {
@@ -10085,7 +10337,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "lisa": {
@@ -10337,7 +10589,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "lynx": {
@@ -10400,7 +10652,22 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
+    "period": "W"
+  },
+  "lyriq": {
+    "name": "lyriq",
+    "vendor": "motorola",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_motorola_lyriq",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "m20lte": {
@@ -10547,7 +10814,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "m5_tab": {
@@ -10643,7 +10910,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "marlin": {
@@ -10832,7 +11099,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "mata": {
@@ -10952,7 +11219,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "merlinx": {
@@ -10985,7 +11252,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "mermaid": {
@@ -11162,7 +11429,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "miatoll": {
@@ -11252,7 +11519,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "mondrian": {
@@ -11291,7 +11558,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "munch": {
@@ -11345,7 +11612,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "nairo": {
@@ -11657,7 +11924,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "nio": {
@@ -11738,7 +12005,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "nuwa": {
@@ -11777,7 +12044,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "nx": {
@@ -12158,7 +12425,28 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
+    "period": "W"
+  },
+  "odin2mini": {
+    "name": "odin2mini",
+    "vendor": "ayn",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-23.2": {
+        "repo_url": "https://github.com/LineageOS/android_device_ayn_odin2mini",
+        "revision": "refs/heads/lineage-23.2",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      },
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_ayn_odin2mini",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "odin2portal": {
@@ -12179,7 +12467,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "odin2thor": {
@@ -12200,7 +12488,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "odin3": {
@@ -12221,7 +12509,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "odin_m0": {
@@ -12392,7 +12680,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "oriole": {
@@ -12467,7 +12755,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "oscar": {
@@ -12524,7 +12812,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "oscarc": {
@@ -12545,7 +12833,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "oscaro": {
@@ -12590,7 +12878,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "oscarru": {
@@ -12611,7 +12899,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "otter": {
@@ -12668,7 +12956,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "panther": {
@@ -12731,7 +13019,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "payton": {
@@ -12869,7 +13157,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "pdx206": {
@@ -12932,7 +13220,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "pdx214": {
@@ -12995,7 +13283,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "pdx215": {
@@ -13058,7 +13346,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "pdx223": {
@@ -13085,7 +13373,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "pdx224": {
@@ -13112,7 +13400,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "pdx225": {
@@ -13157,7 +13445,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "pdx234": {
@@ -13214,7 +13502,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "pdx235": {
@@ -13259,7 +13547,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "pdx237": {
@@ -13316,7 +13604,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "pdx245": {
@@ -13337,7 +13625,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "pdx257": {
@@ -13358,7 +13646,22 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
+    "period": "W"
+  },
+  "pdx268": {
+    "name": "pdx268",
+    "vendor": "sony",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_sony_pdx268",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "peridot": {
@@ -13379,7 +13682,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "perseus": {
@@ -13487,7 +13790,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "pioneer": {
@@ -13598,7 +13901,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "pista": {
@@ -13619,7 +13922,22 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
+    "period": "W"
+  },
+  "plato": {
+    "name": "plato",
+    "vendor": "xiaomi",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_xiaomi_plato",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "polaris": {
@@ -14024,7 +14342,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "pstar": {
@@ -14093,7 +14411,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "pyrite": {
@@ -14114,7 +14432,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "pyxis": {
@@ -14160,6 +14478,21 @@
       }
     },
     "default_branch": "lineage-22.2",
+    "period": "W"
+  },
+  "q5q": {
+    "name": "q5q",
+    "vendor": "samsung",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_samsung_q5q",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "quill": {
@@ -14354,7 +14687,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "r8q": {
@@ -14405,7 +14738,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "r8s": {
@@ -14438,7 +14771,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "racer": {
@@ -14714,7 +15047,22 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
+    "period": "W"
+  },
+  "raspite": {
+    "name": "raspite",
+    "vendor": "amazon",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_amazon_raspite",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "raven": {
@@ -14789,7 +15137,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "redfin": {
@@ -14870,7 +15218,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "renoir": {
@@ -14990,7 +15338,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "rhodep": {
@@ -15035,7 +15383,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "river": {
@@ -15107,6 +15455,21 @@
     "default_branch": "lineage-22.2",
     "period": "W"
   },
+  "roadstr": {
+    "name": "roadstr",
+    "vendor": "motorola",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_motorola_roadstr",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
+    "period": "W"
+  },
   "rosemary": {
     "name": "rosemary",
     "vendor": "xiaomi",
@@ -15149,7 +15512,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "rs988": {
@@ -15293,7 +15656,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "sabrina": {
@@ -15599,7 +15962,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "salami": {
@@ -15662,7 +16025,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "sargo": {
@@ -15920,7 +16283,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "sif": {
@@ -16046,7 +16409,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "stallion": {
@@ -16067,7 +16430,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "style3lm": {
@@ -16169,7 +16532,22 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
+    "period": "W"
+  },
+  "sunstone": {
+    "name": "sunstone",
+    "vendor": "amazon",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_amazon_sunstone",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "surya": {
@@ -16421,7 +16799,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "tegu": {
@@ -16454,7 +16832,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "thor": {
@@ -16493,7 +16871,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "thyme": {
@@ -16532,7 +16910,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "tifa": {
@@ -16553,7 +16931,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "timelm": {
@@ -16631,7 +17009,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "trident": {
@@ -16721,7 +17099,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "tucana": {
@@ -16805,7 +17183,22 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
+    "period": "W"
+  },
+  "tungsten": {
+    "name": "tungsten",
+    "vendor": "amazon",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_amazon_tungsten",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "umi": {
@@ -16856,7 +17249,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "unicorn": {
@@ -16895,7 +17288,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "ursa": {
@@ -17252,7 +17645,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-22.2",
+    "default_branch": "lineage-23.2",
     "period": "W"
   },
   "vela": {
@@ -17357,7 +17750,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "violet": {
@@ -17495,7 +17888,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "vs995": {
@@ -17684,7 +18077,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "walleye": {
@@ -17813,7 +18206,22 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
+    "period": "W"
+  },
+  "xaga": {
+    "name": "xaga",
+    "vendor": "xiaomi",
+    "build_type": "userdebug",
+    "branches": {
+      "lineage-24.0": {
+        "repo_url": "https://github.com/LineageOS/android_device_xiaomi_xaga",
+        "revision": "refs/heads/lineage-24.0",
+        "fetch_lfs": true,
+        "fetch_submodules": false
+      }
+    },
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "xpeng": {
@@ -17876,7 +18284,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "xueying": {
@@ -17915,7 +18323,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "xz2c": {
@@ -18023,7 +18431,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "z3s": {
@@ -18056,7 +18464,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "zeus": {
@@ -18095,7 +18503,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "zippo": {
@@ -18170,7 +18578,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   },
   "zizhan": {
@@ -18209,7 +18617,7 @@
         "fetch_submodules": false
       }
     },
-    "default_branch": "lineage-23.2",
+    "default_branch": "lineage-24.0",
     "period": "W"
   }
 }
