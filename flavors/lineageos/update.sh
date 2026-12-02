@@ -4,7 +4,7 @@ set -e
 
 # LineageOS branches to (re)generate lockfiles for. Override to refresh only
 # a subset, e.g. `VERSIONS="23.2" ./update.sh`.
-read -r -a versions <<<"${VERSIONS:-23.2 23.0 22.2 21.0 20.0}"
+read -r -a versions <<<"${VERSIONS:-24.0 23.2 23.0 22.2 21.0 20.0}"
 
 repo-tool get-lineage-devices devices.json
 
