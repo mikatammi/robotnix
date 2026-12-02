@@ -247,7 +247,13 @@ in
         ])
         (lib.mkIf (config.androidVersion >= 16) [
           ./0001-sign_target_files_apks-Add-pkmd-CLI-args.patch
-          ./0002-releasetools-Use-apksigner-for-most-APK-and-APEX-sig.patch
+          # Android 17 added a log_on_success parameter to common.SignFile().
+          (
+            if config.androidVersion >= 17 then
+              ./0002-releasetools-Use-apksigner-for-most-APK-and-APEX-sig-17.patch
+            else
+              ./0002-releasetools-Use-apksigner-for-most-APK-and-APEX-sig.patch
+          )
           ./0003-releasetools-add-pkcs11_mode-cli-flag.patch
           ./0004-add-public_key_map-option.patch
           ./0005-signapk-add-keyStorePinFile-option.patch
@@ -258,7 +264,12 @@ in
         # --key_lineage is not passed, but we only want to emit the flag
         # (and thus require the patch) when the user has opted in.
         (lib.mkIf (config.androidVersion >= 16 && cfg.keysWithLineage != [ ]) [
-          ./0006-sign_target_files_apks-add-key_lineage-CLI-flag.patch
+          (
+            if config.androidVersion >= 17 then
+              ./0006-sign_target_files_apks-add-key_lineage-CLI-flag-17.patch
+            else
+              ./0006-sign_target_files_apks-add-key_lineage-CLI-flag.patch
+          )
         ])
       ];
       "tools/apksig".patches = lib.mkIf (config.androidVersion >= 16) [
@@ -352,6 +363,9 @@ in
         "hardware.biometrics.fingerprint.virtual"
         "telephonycore"
       ]
+      ++ lib.optionals (config.androidVersion >= 17) [
+        "webapp"
+      ]
     );
 
     signing = {
@@ -429,6 +443,11 @@ in
           "ServiceWifiResources.apk" = "${config.device}/releasekey";
           "WifiDialog.apk" = "${config.device}/releasekey";
           "Bluetooth.apk" = "${config.device}/bluetooth";
+        })
+        // (lib.optionalAttrs (config.androidVersion >= 17) {
+          "TelecomServiceResources.apk" = "${config.device}/releasekey";
+          "TelecomUi.apk" = "${config.device}/releasekey";
+          "WebAppService.apk" = "${config.device}/releasekey";
         });
       extraApexPayloadKeys = builtins.listToAttrs (
         map (name: {

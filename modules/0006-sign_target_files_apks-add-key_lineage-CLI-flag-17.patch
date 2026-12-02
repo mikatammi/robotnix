@@ -1,0 +1,102 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Mika Tammi <mikatammi@gmail.com>
+Date: Sun, 20 Apr 2026 08:45:00 +0200
+Subject: [PATCH 6/6] sign_target_files_apks: add --key_lineage CLI flag
+
+When an APK signing key has been rotated, apksigner accepts a --lineage
+<lineage-file> argument containing a proof-of-rotation chain. Devices
+with the previously-installed APK (signed by the old cert) then accept
+an upgrade signed by the new cert without requiring the app's /data to
+be discarded, preserving per-app UID state across a key rotation.
+
+AOSP's sign_target_files_apks has no native concept of per-key lineage.
+The closest escape hatch is common.py's --extra_apksigner_args, which is
+global — one lineage would be used for every APK signature, which
+breaks whenever the apk's key differs from the lineage's end cert.
+
+Add a repeatable --key_lineage <keyname>=<lineage-file> flag that
+stores per-key lineage paths. SignApk() looks up the resolved key path
+and, when a lineage is present, passes
+  extra_apksigner_args=OPTIONS.extra_apksigner_args + ['--lineage', file]
+to common.SignFile so the rotation proof is attached to just the APKs
+that need it.
+
+Android 17 variant: SignApk() now also passes log_on_success to
+common.SignFile, and the long-option list has entries after
+override_apex_keys=, so the context differs from the Android 16 patch.
+---
+  tools/releasetools/sign_target_files_apks.py | 37 +++++++++++++++++++++++++++-
+  1 file changed, 36 insertions(+), 1 deletion(-)
+
+diff --git a/tools/releasetools/sign_target_files_apks.py b/tools/releasetools/sign_target_files_apks.py
+index dec1723..6218512 100755
+--- a/tools/releasetools/sign_target_files_apks.py
++++ b/tools/releasetools/sign_target_files_apks.py
+@@ -237,6 +237,7 @@ OPTIONS.extra_apks = {}
+ OPTIONS.extra_apex_payload_keys = {}
+ OPTIONS.skip_apks_with_path_prefix = set()
+ OPTIONS.key_map = {}
++OPTIONS.key_lineage = {}
+ OPTIONS.rebuild_recovery = False
+ OPTIONS.replace_ota_keys = False
+ OPTIONS.remove_avb_public_keys = None
+@@ -611,10 +612,40 @@ def SignApk(data, keyname, pw, platform_api_level, codename_to_api_level_map,
+     # Force APK signer to use SHA-1
+     min_api_level = 1
+ 
++  extra_apksigner_args = None
++  if keyname in OPTIONS.key_lineage:
++    # Only APK Signature Scheme v3 carries a SigningCertificateLineage;
++    # v1 (JAR) and v2 each embed a single signer cert with no rotation
++    # slot, so apksigner refuses --lineage while either is enabled
++    # unless the oldest signer is also provided (to sign v1/v2 with the
++    # old cert while v3 gets the new cert + lineage). sign_target_files
++    # _apks' SignApk flow passes exactly one key per APK, so we fall
++    # back to turning v1 and v2 off for rotated-key APKs. Android 9+
++    # PackageManager always picks the highest scheme present on both
++    # old and new APKs for upgrade verification — old APKs were signed
++    # v1+v2+v3, new APKs will be v3-only, Android picks v3, the lineage
++    # proves new-cert is an authorised rotation of old-cert, upgrade
++    # accepted with /data preserved. Our min-sdk is 36 (Android 16),
++    # well past the v3-required era (API 28+), so v3-only signatures
++    # install everywhere the OS actually boots.
++    #
++    # --rotation-min-sdk-version=28: apksigner defaults this to 33, which
++    # would leave SDK 28..32 uncovered by any signer we provide (the old
++    # signer would be expected to cover the pre-rotation window, but we
++    # only pass the new one) — apksigner then errors with "signer configs
++    # do not cover the SDK range for V3 support". 28 is the oldest API
++    # where v3 exists, so declaring rotation from 28 makes the new signer
++    # cover the entire v3 range and v3 signing proceeds.
++    extra_apksigner_args = (OPTIONS.extra_apksigner_args +
++                            ['--v1-signing-enabled=false',
++                             '--v2-signing-enabled=false',
++                             '--rotation-min-sdk-version=28',
++                             '--lineage', OPTIONS.key_lineage[keyname]])
+   common.SignFile(unsigned.name, signed.name, keyname, pw,
+                   min_api_level=min_api_level,
+                   codename_to_api_level_map=codename_to_api_level_map,
+-                  log_on_success=OPTIONS.apk_logging_on_success)
++                  log_on_success=OPTIONS.apk_logging_on_success,
++                  extra_apksigner_args=extra_apksigner_args)
+ 
+   data = None
+   if is_compressed:
+@@ -1973,6 +2004,9 @@ def main(argv):
+       OPTIONS.override_apk_keys = a
+     elif o == "--override_apex_keys":
+       OPTIONS.override_apex_keys = a
++    elif o == "--key_lineage":
++      key, lineage = a.split("=", 1)
++      OPTIONS.key_lineage[key] = lineage
+     elif o in ("--gki_signing_key",  "--gki_signing_algorithm",  "--gki_signing_extra_args"):
+       print(f"{o} is deprecated and does nothing")
+     elif o == "--avb_desktop_trusty_algorithm":
+@@ -2049,6 +2083,7 @@ def main(argv):
+           "allow_gsi_debug_sepolicy",
+           "override_apk_keys=",
+           "override_apex_keys=",
++          "key_lineage=",
+           "threads=",
+           "apk_logging_on_success",
+           "avb_vendor_trusty_vm_key=",
