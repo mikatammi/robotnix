@@ -297,6 +297,7 @@ in
           "14" = 34;
           "15" = 35;
           "16" = 36;
+          "17" = 37;
         }
         .${builtins.toString config.androidVersion} or 32;
 
@@ -508,7 +509,8 @@ in
                   # Fail early if the product was not selected properly
                   test -n "$TARGET_PRODUCT" || exit 1
 
-                  export NINJA_ARGS="-j$NIX_BUILD_CORES ${toString ninjaArgs}"
+                  # "-j N" (with a space) works for both ninja and siso, the Android 17 build runner.
+                  export NINJA_ARGS="-j $NIX_BUILD_CORES ${toString ninjaArgs}"
                   ${preBuild}
                   ${lib.optionalString (makeTargets != [ ]) "m ${toString makeTargets} | cat"}
                   ${postBuild}
